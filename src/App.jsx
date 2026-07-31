@@ -1,5 +1,5 @@
 import './App.css'
-import { Route, Routes } from 'react-router-dom'
+import { Route, Routes } from 'react-router'
 // context
 import { CategoryProvider } from './context/CategoryContext'
 /* componentes */

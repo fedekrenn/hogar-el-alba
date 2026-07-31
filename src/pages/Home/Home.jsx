@@ -1,5 +1,5 @@
 import './Home.css'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 // context
 import { useContext } from 'react'
 import { CategoryContext } from '../../context/CategoryContext'

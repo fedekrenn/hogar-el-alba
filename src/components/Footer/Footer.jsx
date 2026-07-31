@@ -1,5 +1,5 @@
 import './Footer.css'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 /* icons */
 import wspIcon from '../../assets/icons/whatsapp-icon.svg'
 import emailIcon from '../../assets/icons/email-icon.svg'

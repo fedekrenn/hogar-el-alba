@@ -1,5 +1,5 @@
 import './Historia.css'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 import waveHistoria from '../../../assets/img/nosotros/wave-historia-hogar.png'
 
 const Historia = () => {

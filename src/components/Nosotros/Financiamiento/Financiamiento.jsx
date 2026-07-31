@@ -1,5 +1,5 @@
 import './Financiamiento.css'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 /* imágenes */
 import waveFinanciamiento from '../../../assets/img/nosotros/wave-financiamiento.png'
 
